@@ -16,7 +16,7 @@
         },
         "Name": "portfolio.pdcd.net.",
         "Type": "CNAME",
-        "TTL": "300",
+        "TTL": "3600",
         "ResourceRecords": [
           "Paul1404.github.io."
         ]
